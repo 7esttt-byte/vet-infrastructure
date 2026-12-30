@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: vet-hospital
+  labels:
+    app: vet-hospital
+    environment: production
